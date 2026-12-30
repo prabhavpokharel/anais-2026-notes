@@ -2,13 +2,13 @@
 
 Michael Bronstein · Day 3 · December 30, 2026 · Teaching assistants Manuel Lecha and Francesco Ruscio
 
-[Edited transcript](transcript.md) · [Practice with solutions](practice.md) · [Lecturers’ pre-reads](../pre-reads.md#day-3--geometric-deep-learning)
+[Lecture slides · 323 pages](slides/01-geometric-deep-learning.pdf) · [Edited transcript](transcript.md) · [Practice with solutions](practice.md) · [Lecturers’ pre-reads](../pre-reads.md#day-3--geometric-deep-learning)
 
 **Start with a cat in a photo.** Slide the photo to the right. The answer to “Is there a cat?” should stay the same. The answer to “Where is the cat?” should move right. The image changed in exactly the same way in both cases. What we want the model to do depends on the question.
 
 This is the starting point for geometric deep learning. A model can use what we already know about a task to decide which changes to ignore and which to track. We’ll use this idea to go from an image to a collection of points and finally to a network of connected objects.
 
-*Sources.* Part A follows the supplied transcript and the slides. The text begins during the introduction and ends at the tea break. Part B comes from the slides and lecture guide. Page numbers refer to the PDF pages of `Slides/Day_3/GDL_session.pdf`. The timed blocks follow the guide. The examples with small numbers and the practice questions are study aids.
+*Sources.* Part A follows the supplied transcript and the slides. The text begins during the introduction and ends at the tea break. Part B comes from the slides and lecture guide. Page numbers count from the first PDF page. The timed blocks follow the guide. The examples with small numbers and the practice questions are study aids.
 
 ## A · Symmetry, sets and graphs
 

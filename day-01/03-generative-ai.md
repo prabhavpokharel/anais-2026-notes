@@ -2,7 +2,7 @@
 
 Dr. Jie-Huang Zhang · Day 1, session 3
 
-*Source: `Slides/Day_1/session_3.pdf`. Reconstructed from slides.*
+[Lecture slides · Generative AI](slides/03-generative-ai.pdf) · 31 pages
 
 ## How does a model produce a new example?
 

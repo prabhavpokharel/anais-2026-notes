@@ -2,7 +2,7 @@
 
 Prof. Yipeng Liu · Day 2, session 1
 
-*Source: `Slides/Day_2/Session_1.pdf`. Reconstructed from slides.*
+[Lecture slides · Tensor Computing for Machine Learning](slides/01-tensors.pdf) · 125 pages
 
 ## What does each axis mean?
 

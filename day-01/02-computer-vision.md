@@ -2,7 +2,7 @@
 
 Anirban Ray · Day 1, session 2
 
-*Source: `Slides/Day_1/DL4CV_deck.pdf`. Reconstructed from slides.*
+[Lecture slides · Deep Learning for Computer Vision](slides/02-computer-vision.pdf) · 200 pages
 
 ## From pixels to feature maps
 

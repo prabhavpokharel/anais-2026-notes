@@ -1,0 +1,32 @@
+# ANAIS 2026 course files
+
+[Study notes](README.md) · [Timetable](schedule.md) · [Pre-reads](pre-reads.md)
+
+The slides, lab primers and student notebooks are original files from the participant folder. The filenames here follow the session order. Open a session’s notes for worked examples and page references.
+
+## Lecture slides
+
+| Session | Lecturer | Course file | Study notes |
+| --- | --- | --- | --- |
+| Day 1 · 08:30 | Sushant Gautam | [From Math to Machine Learning](day-01/slides/01-machine-learning.pdf) · 48 pages | [Fares and predictions](day-01/01-machine-learning.md) |
+| Day 1 · 10:30 | Anirban Ray | [Deep Learning for Computer Vision](day-01/slides/02-computer-vision.pdf) · 200 pages | [Pixels and filters](day-01/02-computer-vision.md) |
+| Day 1 · 14:00 | Jie-Huang Zhang | [Generative AI](day-01/slides/03-generative-ai.pdf) · 31 pages | [Generation and governance](day-01/03-generative-ai.md) |
+| Day 2 · 08:30 | Yipeng Liu | [Tensor Computing for Machine Learning](day-02/slides/01-tensors.pdf) · 125 pages | [Tensor operations](day-02/01-tensors.md) |
+| Day 2 · 10:30 | Ashutosh Modi | [LLM Alignment](day-02/slides/02-alignment.pdf) · 324 pages | [Learning from preferences](day-02/02-alignment.md) |
+| Day 2 · 14:00 | Mar Gonzàlez I Català | [Interpretability of LLMs](day-02/slides/03-interpretability.zip) · ZIP | [How to open the deck](day-02/03-interpretability.md) |
+| Day 3 · 08:30 and 10:30 | Michael Bronstein | [Geometric Deep Learning](day-03/slides/01-geometric-deep-learning.pdf) · 323 pages | [Symmetry, graphs and diffusion](day-03/01-geometric-deep-learning.md) |
+
+If GitHub skips a large PDF preview, use **Download raw file** on the file page. The [Day 3 deck](https://raw.githubusercontent.com/prabhavpokharel/anais-2026-notes/main/day-03/slides/01-geometric-deep-learning.pdf) is about 64 MB. For the [interpretability archive](https://raw.githubusercontent.com/prabhavpokharel/anais-2026-notes/main/day-02/slides/03-interpretability.zip), extract the ZIP and open the included `index.html` in Chrome or Edge.
+
+## Day 2 foundation lab
+
+Both labs use 32 × 32 grayscale images of handwritten Devanagari characters. Start with the primer, then open the notebook in Colab and save a copy before editing. The setup cells download the datasets during the session.
+
+| Lab | Guide | Slides | Student notebook |
+| --- | --- | --- | --- |
+| The Crooked Scanner · Aritra Ambudh Dutta | [Five exercises](day-02/lab-crooked-scanner.md) | [CNN primer](day-02/labs/crooked-scanner.pdf) | [View](day-02/labs/crooked-scanner.ipynb) · [Open in Colab](https://colab.research.google.com/github/prabhavpokharel/anais-2026-notes/blob/main/day-02/labs/crooked-scanner.ipynb) |
+| Autoencoders and VAEs · Megh Jesalpura | [Reconstruction and classification](day-02/lab-autoencoders.md) | [VAE primer](day-02/labs/autoencoders.pdf) | [View](day-02/labs/autoencoders.ipynb) · [Open in Colab](https://colab.research.google.com/github/prabhavpokharel/anais-2026-notes/blob/main/day-02/labs/autoencoders.ipynb) |
+
+## Refined transcripts
+
+[Day 3 · Session 1 · Geometric Deep Learning](day-03/transcript.md) covers the supplied text up to the 10:00 break. Read it alongside [the slides](day-03/slides/01-geometric-deep-learning.pdf) and try the [worked exercises](day-03/practice.md). The 10:30 session has [slide-based notes](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion). Days 1 and 2 have notes from the course materials.

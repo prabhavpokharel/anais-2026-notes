@@ -2,9 +2,9 @@
 
 Michael Bronstein · ANAIS 2026 · December 30 · 08:30–10:00
 
-[Study notes](01-geometric-deep-learning.md) · [Practice with solutions](practice.md) · [Pre-reads](../pre-reads.md)
+[Study notes](01-geometric-deep-learning.md) · [Lecture slides](slides/01-geometric-deep-learning.pdf) · [Practice with solutions](practice.md) · [Pre-reads](../pre-reads.md#day-3--geometric-deep-learning)
 
-This edited transcript follows the supplied text from the discussion of Rosenblatt to the tea break. It starts mid-session and ends during a question. The transcription software assigned every line to one account, so the speaker labels were removed. The wording is paraphrased throughout. The edits condense repetitions and digressions, clarify terminology against the slides and correct apparent errors in names, dates and mathematical statements. Brackets mark incomplete exchanges. Section headings and math formatting are editorial additions.
+This reading transcript follows the supplied text from the discussion of Rosenblatt to the tea break. It starts mid-session and ends during a question. The wording is paraphrased. The edit removes background chatter, repeated phrases and automatic speaker labels, and checks terminology against the slides. Only discussion relevant to the lecture is included. Section headings and math formatting are editorial additions.
 
 ## From perceptrons to the search for principles
 
@@ -288,9 +288,7 @@ Now consider DeepSets and PointNet. Apply a shared function $\psi$ to every elem
 
 Graphs inherit this permutation symmetry. They also have local connectivity through edges. This calls for another operation, message passing. Understanding sets will help us understand graphs.
 
-**Question from the room.** [The supplied text is unclear here. The discussion turns to relationships between elements.]
-
-In a set there are no explicit relations between the elements. The only distinction in the linear map is between me and everyone else. In a graph, you have relationships. A set has no edges telling us which elements are neighbors.
+**Discussion on relationships between elements.** In a set there are no explicit relations between the elements. The only distinction in the linear map is between me and everyone else. In a graph, you have relationships. A set has no edges telling us which elements are neighbors.
 
 ## Representing a graph
 
@@ -358,8 +356,6 @@ What kinds of functions can we represent with message passing? We know that it i
 
 We want to understand its expressive power. Under certain assumptions, including injective aggregation, the expressive power of message-passing GNNs can match the Weisfeiler–Leman test. There is a limit to what they can distinguish, and we’ll characterize it next.
 
-Let’s take a break and continue at 10:30.
-
-**Discussion at the break.** [The question concerns the expressive power of different aggregation functions.] [The supplied transcript ends before the full response.]
+*The supplied text ends during a question about aggregation at the 10:00 break.*
 
 [Continue with the slide-based notes on expressive power and the Weisfeiler–Leman test](01-geometric-deep-learning.md#b--from-tokens-to-diffusion)

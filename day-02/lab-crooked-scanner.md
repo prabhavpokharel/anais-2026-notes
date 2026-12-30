@@ -2,7 +2,11 @@
 
 Aritra Ambudh Dutta · Day 2 lab
 
-*Sources in `Labs/Day2-Lab/` are `ANAIS_crooked_scanner_student.ipynb` and `Convolutional_Neural_Networks_The_Crooked_Scanner.pdf`. The materials label the tutorial ANAIS 2027 and date it December 29, 2026. These notes follow the Day 2 folder.*
+[CNN primer](labs/crooked-scanner.pdf) · [Student notebook](labs/crooked-scanner.ipynb) · [Open in Colab](https://colab.research.google.com/github/prabhavpokharel/anais-2026-notes/blob/main/day-02/labs/crooked-scanner.ipynb)
+
+Save a copy in Colab, select a T4 GPU runtime if available, and run the cells in order. The notebook downloads the Devanagari dataset from the [authors’ repository](https://github.com/Prasanna1991/DHCD_Dataset). Complete the five exercises as you reach them. In Task 3, the second scanner’s code is deliberately encoded so you can infer its behavior from practice scans.
+
+The original tutorial is labeled ANAIS 2027 and dated December 29, 2026. It appears in the Day 2 lab folder.
 
 ## What happens when the scanner changes?
 

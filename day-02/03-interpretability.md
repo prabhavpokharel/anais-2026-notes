@@ -2,7 +2,9 @@
 
 Mar Gonzàlez I Català · Day 2, session 3
 
-*Sources: the lecture guide and the figures in `Slides/Day_2/anais_day2_session_3.zip`. To view the presentation locally, extract the archive and open `Interpretability of LLMs - slides/index.html` in a browser.*
+[Lecture slides · Interpretability of LLMs](slides/03-interpretability.zip) · 29 MB ZIP with videos
+
+Download and extract the entire archive. Open `Interpretability of LLMs - slides/index.html` in Chrome or Edge. Keep the images and `figures/` folder beside it. Press the right arrow or Space to advance, including through video steps. Press G to jump to a slide.
 
 ## Which input mattered?
 

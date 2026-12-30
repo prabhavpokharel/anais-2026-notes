@@ -2,7 +2,9 @@
 
 Megh Jesalpura · Day 2 lab
 
-*Sources in `Labs/Day2-Lab/` are `lab_exercise2_vae.ipynb` and `Autoencoders_and_Variational_Autoencoders.pdf`.*
+[Autoencoder primer](labs/autoencoders.pdf) · [Student notebook](labs/autoencoders.ipynb) · [Open in Colab](https://colab.research.google.com/github/prabhavpokharel/anais-2026-notes/blob/main/day-02/labs/autoencoders.ipynb)
+
+Save a copy in Colab and run the setup cells in order. The Part 1 heading mentions Kaggle. The code clones [anais_vae](https://github.com/petehollandmj/anais_vae) from GitHub and extracts `archive.zip`. Check that the data loader reports **78,200 images and 46 classes** before training. If the Devanagari directory is missing, the initialization cell can fall back to MNIST digits.
 
 ## What makes a useful latent space?
 

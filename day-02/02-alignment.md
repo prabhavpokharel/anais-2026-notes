@@ -2,7 +2,7 @@
 
 Prof. Ashutosh Modi · Day 2, session 2
 
-*Source: `Slides/Day_2/Session_2.pdf`. Reconstructed from slides.*
+[Lecture slides · LLM Alignment](slides/02-alignment.pdf) · 324 pages
 
 ## From text prediction to preferences
 

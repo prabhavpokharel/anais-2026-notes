@@ -2,7 +2,7 @@
 
 Sushant Gautam · Day 1, session 1
 
-*Source: `Slides/Day_1/From Math to Machine Learning_with_clicks.pdf`. Reconstructed from slides.*
+[Lecture slides · From Math to Machine Learning](slides/01-machine-learning.pdf) · 48 pages
 
 ## What determines a motorbike fare?
 
