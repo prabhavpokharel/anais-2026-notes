@@ -28,12 +28,21 @@ Both labs use 32 × 32 grayscale images of handwritten Devanagari characters. St
 | The Crooked Scanner · Aritra Ambudh Dutta | [Five exercises](day-02/lab-crooked-scanner.md) | [CNN primer](day-02/labs/crooked-scanner.pdf) | [View](day-02/labs/crooked-scanner.ipynb) · [Open in Colab](https://colab.research.google.com/github/prabhavpokharel/anais-2026-notes/blob/main/day-02/labs/crooked-scanner.ipynb) |
 | Autoencoders and VAEs · Megh Jesalpura | [Reconstruction and classification](day-02/lab-autoencoders.md) | [VAE primer](day-02/labs/autoencoders.pdf) | [View](day-02/labs/autoencoders.ipynb) · [Open in Colab](https://colab.research.google.com/github/prabhavpokharel/anais-2026-notes/blob/main/day-02/labs/autoencoders.ipynb) |
 
+## Day 3 GDL lab
+
+[GNN tutorial notebook](day-03/labs/gnn-tutorial.ipynb) · [Lab guide and worked example](day-03/afternoon.md#16001800--gdl-lab)
+
+Francesco Ruscio and Manuel Lecha’s tutorial includes seven core exercises and an optional diffusion exercise. Open the notebook in Colab to run the interactive diagrams. The student copy has its saved outputs cleared.
+
 ## Refined transcripts
 
-The transcripts are edited for readability and omit background conversations. The first two sessions use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
+The transcripts are edited for readability and omit background conversations. All three Day 1 transcripts include elapsed timestamps. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
 
-| Time | Topic | Transcript | Practice |
+| Day and time | Topic | Transcript | Practice |
 | --- | --- | --- | --- |
-| 08:30–10:00 | [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) | [Session 1](day-03/transcript.md) | [Six exercises](day-03/practice.md) |
-| 10:30–12:30 | [Graph comparisons, attention, diffusion and Fourier transforms](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) | [Session 2](day-03/session-2-transcript.md) | [Eight exercises](day-03/session-2-practice.md) |
-| 14:00–15:30 | [Diffusion geometry, interpolation and world models](day-03/afternoon.md) | [Session 3](day-03/session-3-transcript.md) | [Eight exercises](day-03/session-3-practice.md) |
+| Day 1 · 08:30–10:00 | [From Math to Machine Learning](day-01/01-machine-learning.md) | [Session 1](day-01/transcript.md) | [Eight exercises](day-01/practice.md) |
+| Day 1 · 10:30–12:30 | [Deep Learning for Computer Vision](day-01/02-computer-vision.md) | [Session 2](day-01/session-2-transcript.md) | [Eight exercises](day-01/session-2-practice.md) |
+| Day 1 · 14:00–15:30 | [Generative AI and governance](day-01/03-generative-ai.md) | [Session 3](day-01/session-3-transcript.md) | [Eight exercises](day-01/session-3-practice.md) |
+| Day 3 · 08:30–10:00 | [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) | [Session 1](day-03/transcript.md) | [Six exercises](day-03/practice.md) |
+| Day 3 · 10:30–12:30 | [Graph comparisons, attention, diffusion and Fourier transforms](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) | [Session 2](day-03/session-2-transcript.md) | [Eight exercises](day-03/session-2-practice.md) |
+| Day 3 · 14:00–15:30 | [Diffusion geometry, interpolation and world models](day-03/afternoon.md) | [Session 3](day-03/session-3-transcript.md) | [Eight exercises](day-03/session-3-practice.md) |
