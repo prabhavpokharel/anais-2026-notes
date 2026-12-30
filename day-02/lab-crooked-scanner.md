@@ -6,6 +6,8 @@ Aritra Ambudh Dutta · Day 2 lab
 
 ## What happens when the scanner changes?
 
+Start with a familiar letter on paper. Turn the paper sideways. You can probably still read it. A convolutional neural network (CNN) trained only on upright letters may fail. How could we teach it to handle the change? [Review how filters work](../day-01/02-computer-vision.md).
+
 The lab uses 32 × 32 grayscale Devanagari characters. A classifier trained on upright images sees a different distribution when the scanner rotates characters or damages strokes. The notebook compares correcting the input with changing the training data.
 
 ### 1. Establish a baseline

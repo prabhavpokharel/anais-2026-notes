@@ -6,6 +6,8 @@ Dr. Jie-Huang Zhang · Day 1, session 3
 
 ## How does a model produce a new example?
 
+Imagine asking a text model to finish “The capital of Nepal is”. It assigns probabilities to possible next pieces of text, called **tokens**. Once it chooses a token, the longer text becomes the input for the next prediction. The model can learn common facts this way, but a high probability measures how well the continuation fits the context. It does not verify the fact.
+
 A generator learns patterns in a training distribution. Its output depends on how the model represents that distribution and how we sample from it. (pp. 4–14)
 
 | Family | How generation works |
@@ -33,4 +35,4 @@ The slides compare risk-based legal duties in the EU, voluntary frameworks and t
 
 **Study question.** A chatbot cites a real document that contradicts its answer. Which evaluation would catch this failure before release?
 
-[GPT introduction](https://www.3blue1brown.com/lessons/gpt/) · [Attention walkthrough](https://www.3blue1brown.com/lessons/attention/)
+[Lecturer’s pre-reads](../pre-reads.md#day-1--generative-ai) · [GPT introduction](https://www.3blue1brown.com/lessons/gpt/) · [Attention walkthrough](https://www.3blue1brown.com/lessons/attention/)

@@ -6,6 +6,8 @@ Prof. Ashutosh Modi · Day 2, session 2
 
 ## From text prediction to preferences
 
+An LLM is a large language model. **Alignment** here means shaping its behavior to match the instructions and preferences people give it. Imagine a student who has read many textbooks. Demonstrations show the student how to answer a particular kind of question. Comparing two answers gives feedback about which qualities the reader values.
+
 Pretraining teaches a model to predict tokens from context. Supervised fine-tuning (SFT) teaches it to imitate example responses. Preference optimization uses comparisons between responses to shape which ones the model produces. (pp. 7–22, 101–121)
 
 Consider two answers to a question. One confidently guesses a missing fact. The other explains what evidence is missing. A preference label tells us which answer a reviewer favored. The training method determines how that comparison changes the model.
@@ -28,9 +30,9 @@ The Bradley–Terry model turns the score difference into a preference probabili
 | Method | How it uses feedback |
 | --- | --- |
 | REINFORCE with a baseline | Centers the reward to reduce variance in the gradient estimate. |
-| PPO | Clips the probability ratio in its surrogate objective to limit incentives for large updates. |
-| GRPO | Compares rewards within a group of responses to the same prompt to estimate relative advantages. |
-| DPO | Uses chosen and rejected responses directly, comparing policy probabilities to a reference model without fitting a separate reward model. |
+| Proximal policy optimization (PPO) | Compares how likely an action is under the new and old policies. It limits the benefit of making a large change in that probability. |
+| Group relative policy optimization (GRPO) | Compares rewards within a group of responses to the same prompt. A response can earn a positive advantage by scoring above the group average. |
+| Direct preference optimization (DPO) | Uses chosen and rejected responses directly. It compares their probabilities under the current model and a reference model without training a separate reward model. |
 
 See pp. 231–251, 261–291 and 301–321.
 

@@ -6,6 +6,8 @@ Prof. Yipeng Liu · Day 2, session 1
 
 ## What does each axis mean?
 
+Think of a single temperature as a number, a day of hourly readings as a list, and a week of readings as a table with one row per day. Now keep a table for each weather station. The result is a **tensor**, an array indexed by station, day and hour. To locate one reading you need all three indices.
+
 A multispectral image has rows, columns and wavelength bands. Each axis is a **mode**. Fix two indices and vary the third to get a fiber. Fix just the band to get a two-dimensional slice. Unfolding turns the tensor into a matrix by grouping indices. The entries survive the reshape, but the choice of grouping affects which relationships are easy to model. (pp. 3–10)
 
 For a 3 × 4 × 2 tensor, the three single-mode unfoldings have shapes 3 × 8, 4 × 6 and 2 × 12. A contraction pairs axes across tensors and sums over the paired indices. Matrix multiplication is the familiar case.
@@ -28,4 +30,4 @@ With scattered missing entries, each wavelength band can still have observations
 
 **Transfer question.** In a user × movie × month ratings tensor, which factor could a movie × genre matrix help estimate? The movie factor is shared across both datasets. (p. 66)
 
-Further reading from the guide: *Tensor Computation for Data Analysis* by Liu, Liu, Long and Zhu (2022), and *Tensor Regression* by Liu, Zhu and Long (2021).
+[Lecturer’s readings on tensor computing](../pre-reads.md#tensor-computing) · [Next: how the same idea appears in graphs](../day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs)

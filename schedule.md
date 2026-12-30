@@ -1,6 +1,6 @@
 # ANAIS 2026 timetable
 
-[Study notes](README.md) · Kathmandu World School, Bhaktapur · Nepal local time
+[Study notes](README.md) · [Lecturers’ pre-reads](pre-reads.md) · Kathmandu World School, Bhaktapur · Nepal local time
 
 The dates and time slots follow the participant timetable. Day numbers follow the lecture guide, which skips the January 1 hike. Linked sessions have notes or study prompts. For a transcript, the date and start time identify the session.
 
@@ -8,7 +8,7 @@ The dates and time slots follow the participant timetable. Day numbers follow th
 | --- | --- | --- | --- | --- | --- |
 | 1 | Mon, Dec 28 | Opening and [Introduction to ML](day-01/01-machine-learning.md) · Sushant Gautam | [Deep learning for computer vision](day-01/02-computer-vision.md) · Anirban Ray | [Generative AI](day-01/03-generative-ai.md) · Jie-Huang Zhang | Hackathon introduction |
 | 2 | Tue, Dec 29 | [Tensor computing for ML](day-02/01-tensors.md) · Yipeng Liu | [LLM alignment and safety](day-02/02-alignment.md) · Ashutosh Modi | [Interpretability](day-02/03-interpretability.md) · Mar Gonzàlez I Català | Foundation lab · [Crooked Scanner](day-02/lab-crooked-scanner.md) and [VAEs](day-02/lab-autoencoders.md) |
-| 3 | Wed, Dec 30 | [Geometric deep learning, A1–A6](day-03/01-geometric-deep-learning.md) · Michael Bronstein | [Geometric deep learning, B1–B8](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · Michael Bronstein | [Diffusion Geometry](day-03/afternoon.md) · Iolo Jones | [GDL lab](day-03/afternoon.md#16001800--gdl-lab) |
+| 3 | Wed, Dec 30 | [Geometric deep learning, A1–A6](day-03/01-geometric-deep-learning.md) · Michael Bronstein · [Transcript](day-03/transcript.md) | [Geometric deep learning, B1–B8](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · Michael Bronstein | [Diffusion Geometry](day-03/afternoon.md) · Iolo Jones | [GDL lab](day-03/afternoon.md#16001800--gdl-lab) |
 | 4 | Thu, Dec 31 | Foundation models on structured data · İsmail İlkan Ceylan | Foundation models on structured data · continued | Generative modeling · Alex Tong | GDL lab |
 | — | Fri, Jan 1 | Hiking day | | | |
 | 5 | Sat, Jan 2 | Introduction to reinforcement learning · Manoj Shakya | World models · Loris Bazzani | World models for reasoning and control · Saurav Jha (online) | Hackathon preparation |

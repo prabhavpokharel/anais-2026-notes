@@ -6,6 +6,8 @@ Mar Gonzàlez I Català · Day 2, session 3
 
 ## Which input mattered?
 
+Imagine a model predicts “Paris” from a question about France. Did it rely on the word “France”, a hint elsewhere in the question, or a familiar sentence pattern? **Interpretability** asks how the model reached that answer. Start by changing one part of the question and checking how the prediction changes.
+
 Occlusion removes or replaces a piece of the input and measures the change in an output score. Gradient saliency measures local sensitivity to a small change in the input representation. An attention map shows where a head assigns weight. Each gives a different kind of evidence.
 
 ## Where does the model carry information?
@@ -31,4 +33,4 @@ With **superposition**, a model can represent more features than it has individu
 
 **Question to revisit.** If a model writes a plausible chain of thought, what happens when a hidden hint changes its answer? Compare the change in the answer with whether the explanation mentions the hint.
 
-[Transformers](https://www.3blue1brown.com/lessons/gpt/) · [Attention](https://www.3blue1brown.com/lessons/attention/) · [Explore features on Neuronpedia](https://www.neuronpedia.org/)
+[Lecturer’s pre-reads](../pre-reads.md#interpretability) · [Transformers](https://www.3blue1brown.com/lessons/gpt/) · [Attention](https://www.3blue1brown.com/lessons/attention/) · [Explore features on Neuronpedia](https://www.neuronpedia.org/)
