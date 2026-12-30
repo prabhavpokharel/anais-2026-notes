@@ -1,0 +1,29 @@
+# The Crooked Scanner
+
+Aritra Ambudh Dutta · Day 2 lab
+
+*Sources in `Labs/Day2-Lab/` are `ANAIS_crooked_scanner_student.ipynb` and `Convolutional_Neural_Networks_The_Crooked_Scanner.pdf`. The materials label the tutorial ANAIS 2027 and date it December 29, 2026. These notes follow the Day 2 folder.*
+
+## What happens when the scanner changes?
+
+The lab uses 32 × 32 grayscale Devanagari characters. A classifier trained on upright images sees a different distribution when the scanner rotates characters or damages strokes. The notebook compares correcting the input with changing the training data.
+
+### 1. Establish a baseline
+
+Complete the residual stage. The main path uses two 3 × 3 convolutions with batch normalization and a ReLU between them. Add the shortcut, then apply ReLU and pooling. The first stage takes a 1 × 32 × 32 image to 32 × 16 × 16 features. (Primer, pp. 6–11)
+
+Compare the same classifier on upright and rotated images. A filter that recognizes a vertical stroke can respond differently when rotation turns that stroke sideways.
+
+### 2. Estimate and undo rotation
+
+Create training pairs by rotating upright characters through known angles. Train a second CNN to predict $(\cos \theta, \sin \theta)$. Recover the angle with `atan2(sin, cos)` and rotate the scan back before classification. (pp. 14–15)
+
+The angles 179° and −179° are only 2° apart on a circle. The two-component representation keeps them close. Characters with rotational symmetry may still have ambiguous orientations.
+
+### 3. Adapt to damage
+
+Implement three degradations and use the practice scans to identify which transformations the second scanner applies. Combine the chosen transformations in `degrade`. Keep a quarter of training images clean and compare performance on clean and damaged examples. Reserve the final scans for one evaluation after choosing the settings. (pp. 16–18)
+
+**What to record in a run.** Compare clean accuracy, rotated accuracy before and after correction, and accuracy on damaged practice scans. Save examples where the predicted angle looks plausible but the character is still misclassified.
+
+[Review residual connections](../day-01/02-computer-vision.md) · [Compare with latent-space classification](lab-autoencoders.md)

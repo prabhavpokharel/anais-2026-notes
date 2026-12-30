@@ -1,0 +1,29 @@
+# Autoencoders and variational autoencoders
+
+Megh Jesalpura · Day 2 lab
+
+*Sources in `Labs/Day2-Lab/` are `lab_exercise2_vae.ipynb` and `Autoencoders_and_Variational_Autoencoders.pdf`.*
+
+## What makes a useful latent space?
+
+The notebook uses 32 × 32 grayscale Devanagari images. A deterministic autoencoder maps an image $x$ to a code $z$ and decodes it into a reconstruction. A narrow bottleneck forces the encoder to choose what information to retain. An overcomplete code can make copying easier. Compare reconstructions on held-out images to see whether the added capacity helps. (Primer, pp. 2–3)
+
+Low reconstruction error alone gives little information about what the decoder will produce between the codes it has seen during training.
+
+## How the VAE changes the experiment
+
+The encoder estimates a distribution $q_\phi(z \mid x)$, typically a Gaussian with a learned mean and diagonal variance. The decoder models $p_\theta(x \mid z)$. To sample while keeping the computation differentiable, draw standard Gaussian noise and transform it. (pp. 4–8)
+
+$$
+z = \mu_\phi(x) + \sigma_\phi(x) \odot \epsilon, \qquad \epsilon \sim \mathcal{N}(0,I)
+$$
+
+Maximizing the evidence lower bound (ELBO) balances expected reconstruction log-likelihood against the KL divergence between the encoder distribution and the prior. The first term rewards a code that helps explain the image. The second encourages a latent space that can be sampled from the prior.
+
+## Three comparisons for the notebook
+
+- **Reconstruction.** Compare a standard autoencoder, an overcomplete autoencoder and a VAE on the same held-out characters. Look for missing or blurred strokes.
+- **Generation.** Decode samples from the prior and interpolate between two encoded characters. Check whether intermediate images remain recognizable.
+- **Classification.** Train a classifier on the latent code. Compare the encoder mean with sampled codes and use the same split when comparing with [the CNN lab](lab-crooked-scanner.md). The primer leaves the classifier design open (p. 9).
+
+**Question.** Which character details can a reconstruction lose before a classifier starts confusing two classes?
