@@ -21,7 +21,7 @@ Choose a question to follow through the school. Each path starts with a familiar
 
 ## Session notes
 
-Days 1 and 2 use the shared materials because I missed those recordings. Day 3 includes edited transcripts for both morning sessions. The afternoon page has study prompts. Slide references count from the first PDF page.
+Days 1 and 2 use the shared materials because I missed those recordings. Day 3 includes edited transcripts for both morning sessions, the afternoon lecture slides and lab study prompts. Slide references count from the first PDF page.
 
 ## Day 1 · December 28
 
@@ -43,7 +43,8 @@ Days 1 and 2 use the shared materials because I missed those recordings. Day 3 i
   - **08:30–10:00** · [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) · [Session 1 transcript](day-03/transcript.md) · [Six exercises](day-03/practice.md)
   - **10:30–12:30** · [Graph comparisons, attention and diffusion](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Session 2 transcript](day-03/session-2-transcript.md) · [Eight exercises](day-03/session-2-practice.md)
   - [Reading by lecture block](pre-reads.md#day-3--geometric-deep-learning)
-- [Diffusion Geometry and GDL lab](day-03/afternoon.md) — Iolo Jones, 14:00–15:30. Lab, 16:00–18:00. Schedule and study questions pending session notes.
+- **14:00–15:30** · [Session 3: Diffusion Geometry](day-03/afternoon.md) · [Slides](day-03/slides/03-diffusion-geometry.pdf) — Iolo Jones.
+- **16:00–18:00** · [GDL lab study prompts](day-03/afternoon.md#16001800--gdl-lab)
 
 ## Adding session notes
 

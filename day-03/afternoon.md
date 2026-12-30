@@ -2,11 +2,11 @@
 
 Day 3 · December 30, 2026
 
-*The lecture guide supplies the schedule. The questions below are study prompts based on the [morning session](01-geometric-deep-learning.md). Session notes are pending.*
+*The lecture guide supplies the schedule. The questions below are study prompts based on the [morning session](01-geometric-deep-learning.md).*
 
 ## 14:00–15:30 · Diffusion Geometry
 
-Iolo Jones
+Iolo Jones · [Diffusion geometry: finding and using the structure of data](slides/03-diffusion-geometry.pdf) · 118 slides
 
 - How does the distance between two points change when we compare the distributions reached by diffusion from each point?
 - What does a short diffusion time reveal about local neighborhoods? What survives at longer times?
