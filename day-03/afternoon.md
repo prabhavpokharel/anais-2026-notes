@@ -132,6 +132,39 @@ Slide 118 lists the research behind the lecture. For more detail on the mathemat
 
 ## 16:00–18:00 · GDL lab
 
-- What are the nodes, edges and features in the exercise?
-- Which transformation should preserve the prediction, and which should transform it?
-- What happens if we permute the input and compare the outputs after undoing the permutation?
+**What can a GNN see?** · Francesco Ruscio and Manuel Lecha · [Student notebook](labs/gnn-tutorial.ipynb)
+
+The lab takes up a question from [Session 2](01-geometric-deep-learning.md#b--from-tokens-to-diffusion). Can a graph neural network tell a six-node ring from two separate triangles? Draw both graphs before opening the notebook. Each has six nodes and six edges. Every node has two neighbors.
+
+### Run the notebook
+
+1. Download the [notebook](labs/gnn-tutorial.ipynb) and upload it to [Google Colab](https://colab.research.google.com/). A CPU runtime is enough. Run the setup cell first to install PyTorch Geometric.
+2. Use **Shift + Enter** to run one cell at a time. The interactive diagrams start when you run their cells. Make a prediction before revealing the result.
+3. In each exercise, replace the `...` placeholders, run the cell and then run its check. If you get stuck, the 🔑 cell loads the authors’ solution so you can continue.
+
+The student copy keeps the original code, diagrams and eight exercises. Saved outputs were cleared, including a previous error in the first check.
+
+### Follow the experiment
+
+| Notebook section | What to try |
+| --- | --- |
+| Parts 1–2 · Graphs and color refinement | Rename the nodes. Which properties stay fixed? Run the Weisfeiler–Leman (WL) test and see why counting neighbors misses the triangles. |
+| Parts 3–4 · Matrices and message passing | Shuffle the node order. Check that each node keeps its result when the feature rows and both adjacency axes move together. Compare GIN’s sum, GCN’s degree-based weights and GAT’s learned attention weights. |
+| Part 5 · Predict paper topics | Cora contains 2,708 research papers linked by citations. The model uses the whole network but computes training loss on 140 labeled papers. Compare the model that ignores edges with the three graph layers. |
+| Part 6 · Random walks | Record each node’s probability of returning home after 1, 2 and 3 steps. Use these probabilities as extra features and repeat the graph classification experiment. |
+| Optional · Heat diffusion | Start with heat at one node. Compare what happens after 20 steps in the ring and in the two triangles. |
+
+### Try the three-step walk by hand
+
+At each step, choose one of the two neighbors with equal probability. After two steps, the chance of returning home is $1/2$ in both graphs. What happens after three?
+
+<details>
+<summary>Show the answer</summary>
+
+On the ring, every step switches between even and odd positions. After three steps the walker cannot be back where it started. The probability is zero.
+
+In a triangle, the walker can return by going all the way around in either direction. Each route has probability $(1/2)^3=1/8$. Together they give $1/4$. This third return probability lets a model distinguish the two graphs even when all nodes start with the same features.
+
+</details>
+
+For the optional diffusion exercise, the initial heat is concentrated on one node. This gives the nodes different starting values. In the long run the ring shares the heat across all six nodes. In the disconnected graph only the three nodes in the starting triangle receive heat. [Review graph diffusion](01-geometric-deep-learning.md#b8--heat-diffusion-on-graphs) · [Compare with the afternoon’s random walks](#how-random-walks-reveal-the-tangent-space)
