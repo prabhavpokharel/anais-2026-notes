@@ -1,4 +1,4 @@
-# Geometric deep learning · Edited transcript
+# Geometric deep learning · Session 1 edited transcript
 
 Michael Bronstein · ANAIS 2026 · December 30 · 08:30–10:00
 
@@ -358,4 +358,4 @@ We want to understand its expressive power. Under certain assumptions, including
 
 *The supplied text ends during a question about aggregation at the 10:00 break.*
 
-[Continue with the slide-based notes on expressive power and the Weisfeiler–Leman test](01-geometric-deep-learning.md#b--from-tokens-to-diffusion)
+[Continue with the Session 2 transcript](session-2-transcript.md) · [Study notes on expressive power and the Weisfeiler–Leman test](01-geometric-deep-learning.md#b--from-tokens-to-diffusion)

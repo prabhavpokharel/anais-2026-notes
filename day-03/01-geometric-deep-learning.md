@@ -2,13 +2,18 @@
 
 Michael Bronstein · Day 3 · December 30, 2026 · Teaching assistants Manuel Lecha and Francesco Ruscio
 
-[Lecture slides · 323 pages](slides/01-geometric-deep-learning.pdf) · [Edited transcript](transcript.md) · [Practice with solutions](practice.md) · [Lecturers’ pre-reads](../pre-reads.md#day-3--geometric-deep-learning)
+[Lecture slides · 323 pages](slides/01-geometric-deep-learning.pdf) · [Lecturers’ pre-reads](../pre-reads.md#day-3--geometric-deep-learning)
+
+| Session | Notes | Transcript | Practice |
+| --- | --- | --- | --- |
+| 08:30–10:00 | [Symmetry, sets and graphs](#a--symmetry-sets-and-graphs) | [Session 1](transcript.md) | [Six exercises](practice.md) |
+| 10:30–12:30 | [From tokens to diffusion](#b--from-tokens-to-diffusion) | [Session 2](session-2-transcript.md) | [Eight exercises](session-2-practice.md) |
 
 **Start with a cat in a photo.** Slide the photo to the right. The answer to “Is there a cat?” should stay the same. The answer to “Where is the cat?” should move right. The image changed in exactly the same way in both cases. What we want the model to do depends on the question.
 
 This is the starting point for geometric deep learning. A model can use what we already know about a task to decide which changes to ignore and which to track. We’ll use this idea to go from an image to a collection of points and finally to a network of connected objects.
 
-*Sources.* Part A follows the supplied transcript and the slides. The text begins during the introduction and ends at the tea break. Part B comes from the slides and lecture guide. Page numbers count from the first PDF page. The timed blocks follow the guide. The examples with small numbers and the practice questions are study aids.
+*Sources.* Both sessions draw on the transcripts, slides and lecture guide. Page numbers count from the first PDF page. The small numerical examples and practice questions are study aids.
 
 ## A · Symmetry, sets and graphs
 
@@ -129,52 +134,169 @@ A permutation matrix $P$ reorders the rows of $X$ to give $PX$. The adjacency ma
 
 When neighbors tend to be similar, called **homophily**, averaging can smooth out noise. When neighbors tend to differ, called **heterophily**, their differences may carry useful information. The choice of graph operation and how channels are mixed both matter. (pp. 148–156)
 
-**Where the transcript ends.** If two graphs produce the same messages at every step, can we tell them apart? The next block tackles that question. [Read the closing discussion](transcript.md#what-can-message-passing-distinguish) · [Practice Part A](practice.md)
+**Where Session 1 ends.** If two graphs produce the same messages at every step, can we tell them apart? The next block tackles that question. [Read the closing discussion](transcript.md#what-can-message-passing-distinguish) · [Practice Part A](practice.md)
 
 ## B · From tokens to diffusion
 
-*From the slides and lecture guide, starting at 10:30.* The transcript ends before this block. You can follow the examples using the three-person graph above.
+[Session 2 transcript](session-2-transcript.md) · [Eight exercises with solutions](session-2-practice.md) · [Lecture slides](slides/01-geometric-deep-learning.pdf)
 
-### B1 · 10:30 · What message passing misses
+**Start with a question.** If every person in a group has exactly two friends, does that tell you whether everyone belongs to one circle of friends? This is the problem that opens the second session. It leads to a broader question about what information survives when a model combines messages.
 
-Two graphs are **isomorphic** if we can rename their nodes to make the connections match exactly. The Weisfeiler–Leman test tries to tell graphs apart. Start by giving each node a color. In each round, give two nodes the same new color if their old colors match and they received the same multiset of colors from their neighbors. Use the same rule on both graphs. Different color counts prove the graphs differ. Matching counts can leave the question unresolved. (pp. 161–190)
+The block numbers follow the timetable. The lecture took up heat diffusion before grids and Fourier transforms, so B8 appears before B5 here. The numerical examples are study aids.
 
-**Example.** A six-node cycle and two disjoint triangles each have six nodes of degree two. With identical initial features, every node receives the same pair of messages in every round. Standard message passing with a shared update and invariant pooling cannot distinguish the two graphs in this setup.
+### B1 · What message passing misses
 
-### B2 · 10:45 · Transformers and position
+Imagine two drawings of the same friendship network. In one, A is in the middle of the page. In the other, A is at the edge. If every friendship is preserved, the drawings describe the same graph.
 
-The sentences “Dog bites man” and “Man bites dog” contain the same words. A model that only counts words loses who did what. A transformer treats pieces of text, called **tokens**, as nodes. In full self-attention each token can receive information from every other token. A causal mask restricts a position to itself and earlier tokens. Positional features give the model information about order. (pp. 190–197)
+Two graphs are **isomorphic** if we can match their nodes one-to-one so that two nodes are connected in one graph exactly when their partners are connected in the other. A matching of a graph to itself is an **automorphism**. Swapping the ends of the path A — B — C is one example. (pp. 157–165)
 
-The guide also lists rotary position embeddings (RoPE). Rotating pairs of query and key coordinates by position-dependent angles makes their dot product depend on relative position. [Rotary embeddings](https://blog.eleuther.ai/rotary-embeddings/)
+The **expressive power** of a graph model concerns the distinctions it can make. If two graphs always receive the same representation, no classifier using only that representation can separate them.
 
-### B3 · 11:00 · Geometric graphs in 3D
+#### How to compare graphs with colors
 
-A molecular graph can carry both a bond structure and coordinates. Imagine rotating a molecule in your hand. Its energy stays the same, while an arrow representing a force on an atom rotates with it. Distances between atoms stay the same under translation and rotation. SchNet uses distance-based interactions. Equivariant models can also carry directional features that rotate with the molecule. (pp. 198–222)
+The one-dimensional Weisfeiler–Leman test (**1-WL**) assigns each node a label, called a color. Start with a single color for every node. In each round, record the node’s current color and the **multiset** of neighbor colors, including repeated colors. Give identical records the same new color and different records different colors. Use the same rule for both graphs. (pp. 172–183)
 
-### B4 · 11:15 · Distances, forces and frames
+Try a four-node path and a four-node star. Both have four nodes and three edges.
 
-A mirror reflection preserves all pairwise distances. A model using distances alone cannot distinguish mirror images when handedness matters. Directional features and local frames offer ways to represent orientation. The deck illustrates the limits of scalar messages with chair and boat conformations of glucose. (pp. 223–232)
+```text
+Path    A —— B —— C —— D
 
-### B5 · 11:30 · Why convolution uses shared weights
+Star         A
+             |
+        B —— C —— D
+```
 
-On a periodic one-dimensional grid, shifting the input should shift the output. A linear local rule can use left, center and right weights at every position. Reusing those weights gives a convolution. The ordered offsets on a grid carry information that an unordered graph neighborhood lacks. (pp. 259–276)
+| After one round | Path | Star |
+| --- | ---: | ---: |
+| Nodes with one neighbor | 2 | 3 |
+| Nodes with two neighbors | 2 | 0 |
+| Nodes with three neighbors | 0 | 1 |
 
-### B6 · 11:45 · Fourier transform
+The counts differ, so the graphs cannot be isomorphic. If counts agree, continue refining until no color group splits. Even then, matching counts may leave the question open.
 
-A Fourier transform describes a signal as a mixture of waves. A slowly changing row of pixel values mostly needs low frequencies. Alternating black and white pixels need a high frequency. On a grid with wraparound, convolution becomes multiplication of matching wave coefficients. Transform the signal and filter, multiply the coefficients, then transform back. A fast Fourier transform (FFT) speeds this up. For small filters the cost of the transforms can outweigh the savings. (pp. 278–280 and the guide)
+**A limit.** A ring of six people and two separate triangles both give each person two neighbors. Starting with identical features, each person receives two identical messages in every round. A standard message-passing network with a shared update and invariant graph readout cannot tell these cases apart. Yet only the ring lets a message reach every person. [Try the six-node example](practice.md#5-can-more-layers-tell-these-graphs-apart).
 
-### B7 · 12:00 · The graph Laplacian
+**Why the aggregation rule matters.** The mean of one red message and the mean of two identical red messages are the same. An **injective** rule gives different outputs for distinct inputs. A sum of color-count vectors can preserve these multiplicities. Under suitable assumptions about the features, injective aggregation, updates and readout allow a message-passing network to match 1-WL. A plain sum of arbitrary numbers can still lose information. [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826)
 
-The **degree** of a node is its number of neighbors. Put the degrees on the diagonal of a matrix $D$. The unnormalized graph Laplacian is $L=D-A$. For the three-person path, the degrees are 1, 2 and 1. At B, the Laplacian gives $2(5)-2-2=6$. This measures how much B’s value differs from its neighbors.
+#### When a message gets squeezed
 
-The graph has its own versions of waves. These are the Laplacian’s eigenvectors, patterns that the Laplacian scales without changing their shape. The scale factor is the eigenvalue. Low eigenvalues correspond to patterns that vary slowly across connected nodes. A spectral filter changes the strength of each pattern. [Graphs chapter](https://geometricdeeplearning.com/book/graphs.html)
+Imagine two busy groups with a single person on each side relaying all messages between them. Many distant signals have to fit through that one connection. This is **oversquashing**. The lecture described measuring it by changing a distant input slightly and checking how much the output changes. Adding selected communication edges is called **rewiring**. It changes the routes the model can use. [Graph bottlenecks and curvature](https://arxiv.org/abs/2111.14522)
 
-### B8 · 12:15 · Heat diffusion on graphs
+[Transcript · color refinement](session-2-transcript.md#refining-the-colors) · [Exercise 1](session-2-practice.md#1-refine-the-colors-twice)
 
-Imagine the three values 2, 5 and 2 are temperatures. Heat flows from B to both endpoints. The rate of change is $-Lx=(3,-6,3)$, so each endpoint warms up while B cools down. The sum of these rates is zero. Heat moves between nodes and the total stays fixed.
+### B2 · Transformers and position
 
-The equation $\dot{x}=-Lx$ describes this continuous change. A pattern with eigenvalue $\lambda$ decays by a factor $e^{-t\lambda}$, so high-frequency variation fades first. Repeated smoothing can make node representations hard to distinguish. The deck discusses how learned channel mixing can change that behavior. (pp. 233–258)
+In full self-attention, each token can receive a message from every token, including itself. The receiving token’s **query** describes what it is looking for. Each candidate’s **key** helps determine its weight, and its **value** supplies the information to combine. The weights depend on the input. (pp. 189–197)
 
-**Check.** On a connected graph, what survives after a long time under this heat equation? The constant component survives because its eigenvalue is zero. With the unnormalized Laplacian, its value is the initial mean.
+For a toy example, suppose one token receives values 2, 4 and 8, with weights 0.5, 0.25 and 0.25. It gets $0.5(2)+0.25(4)+0.25(8)=4$. A different token can assign different weights to exactly the same values.
 
-[Practice with solutions](practice.md) · [Geometric Deep Learning book](https://geometricdeeplearning.com/book/) · [Geometric graphs](https://geometricdeeplearning.com/book/geometricgraphs.html) · [Afternoon schedule](afternoon.md)
+Consider “Dog bites man” and “Man bites dog.” Without position information or a mask, swapping tokens simply swaps the corresponding outputs. The model needs some way to learn who did what.
+
+- **Change the connections.** A causal mask lets each position read itself and earlier tokens. Position 2 can see positions 1 and 2, but cannot read position 3.
+- **Change the features.** Add a position-dependent pattern to the token features. The original transformer used sines and cosines. Rotary position embeddings (RoPE) rotate pairs of query and key coordinates so the comparison depends on relative position.
+
+In a molecule, a file’s row order is arbitrary. Useful positional information there might include how many triangles touch an atom, or how likely a random walk is to return to it. [Transcript · position in sentences and graphs](session-2-transcript.md#discussion--position-in-a-sentence-and-position-in-a-graph) · [Attention walkthrough](https://www.3blue1brown.com/lessons/attention/)
+
+### B3 · Geometric graphs in 3D
+
+A molecular graph can include atom types, bonds and coordinates. Imagine turning the entire molecule through 90° counterclockwise about the vertical axis. Use the horizontal plane for this example. (pp. 198–217)
+
+| Feature | Before | After rotation | After moving everything 5 units right |
+| --- | --- | --- | --- |
+| Atom type | Oxygen | Oxygen | Oxygen |
+| Position | $(2,1)$ | $(-1,2)$ | $(7,1)$ |
+| Force vector | $(3,0)$ | $(0,3)$ | $(3,0)$ |
+| Distance to a second atom | 4 | 4 | 4 |
+
+Each transformation starts from the original. The atom’s position depends on our choice of origin. A force has a direction and magnitude, so it rotates but does not pick up a translation. A model predicting a scalar energy should be invariant to rigid motions. A model predicting forces should be equivariant to rotations.
+
+**Why treat vectors differently?** A list of three numbers could describe a color or a direction. Rotating the molecule changes the direction, but the color channels need no such rotation. [Try rotating a vector before and after ReLU](session-2-practice.md#4-test-a-vector-operation).
+
+### B4 · Distances, angles and orientation
+
+SchNet uses distances between pairs of atoms. DimeNet also uses angles between triples. These quantities survive a common translation or rotation. A mirror reflection preserves them too, which can be a problem when handedness matters. (pp. 216–225)
+
+**Try this with your hands.** Your left and right hands are mirror images. You can turn one around, but you cannot make the two coincide with both palms facing the same way and all the fingers aligned. A distance-only description cannot see the difference between a shape and its reflection.
+
+There is another limitation. Imagine two rigid triangles sharing an edge. Fold one triangle around the shared edge like a book cover. The lengths and angles *within each triangle* stay the same, but the relative orientation changes. The lecture’s chair and boat example on p. 223 illustrates why local scalar summaries can lose information about a whole structure.
+
+An equivariant model such as PaiNN can pass directional features alongside scalar ones. It can use an invariant number, such as a distance-dependent weight, to scale a vector without changing how the vector rotates. Keeping directions can help with relative orientation. Distinguishing mirror images also requires a model that can use handedness. [PaiNN paper](https://arxiv.org/abs/2102.03150) · [Transcript · geometric messages](session-2-transcript.md#how-much-geometry-survives-a-message)
+
+### B8 · Heat diffusion on graphs
+
+Picture each node as a particle whose position is its feature vector. A network layer moves the particles a little. The graph tells us which particles can interact. In this view, a layer resembles a small step in time. (pp. 233–241)
+
+Return to A — B — C with temperatures $(2,5,2)$. B is hotter than both neighbors. How fast should it cool? The lecture uses a neighbor-average rule. The earlier practice example uses a sum of differences. Comparing them makes the role of the degree clear.
+
+| Rule | A | B | C |
+| --- | ---: | ---: | ---: |
+| Current temperature | 2 | 5 | 2 |
+| Average of neighbors | 5 | 2 | 5 |
+| Rate from neighbor average minus own value | +3 | −3 | +3 |
+| Rate from the sum of differences | +3 | −6 | +3 |
+
+B has two neighbors. In the sum rule it loses 3 to each. In the average rule it divides the total change by two. With a step size of one quarter, the average rule gives $(2.75,4.25,2.75)$ and the sum rule gives $(2.75,3.5,2.75)$. [Work through both rules](session-2-practice.md#5-compare-two-heat-rules).
+
+#### What gets lost when everything becomes similar?
+
+A **graph gradient** records differences across edges. For the path, the two temperature gaps have magnitudes 3 and 3. **Divergence** collects the signed flows at a node. Combining these operations gives a graph Laplacian, with the sign depending on the convention.
+
+The **Dirichlet energy** measures variation across edges. Count each undirected edge once and use half the sum of squared differences. Here the energy is $(3^2+3^2)/2=9$. After the quarter-step using the sum rule, each gap is 0.75 and the energy falls to 0.5625. This is the idea of a **gradient flow**, where the features evolve in a direction that lowers an energy. (pp. 242–246)
+
+- **Oversmoothing** happens when repeated mixing makes node features too similar to tell apart. **Oversquashing** is the bottleneck problem from B1.
+- **Homophily** means neighbors tend to be similar. If we keep known labels fixed, averaging can help fill in missing ones. **Heterophily** means neighbors tend to differ. In a graph where every red node is linked only to blue ones, averaging may erase the distinction we need.
+
+The lecture’s gradient-flow example uses a learned matrix to mix feature channels. Some directions can bring features together while others push them apart. This can prevent oversmoothing under suitable conditions. [Understanding convolution on graphs via energies](https://arxiv.org/abs/2206.10991)
+
+#### Why a blurred image leads back to attention
+
+Imagine a row of pixels with brightness values $(10,10,90,90)$. A fixed average of the three values around the second pixel changes it from 10 to about 37. The edge becomes less sharp. A rule that gives the bright neighbor less weight can preserve the boundary. (pp. 250–257)
+
+A bilateral filter uses a fixed rule based on spatial and color differences. Attention can learn how much to weight each neighbor. If the weights sum to 1 and we take a unit step, adding the weighted differences to the current value gives a weighted average of the neighbor values. [Transcript · filters and attention](session-2-transcript.md#discussion--what-does-a-filter-know-about-the-image)
+
+### B5 · Why convolution uses shared weights
+
+Take a row of four values and connect the last back to the first. This **ring** has periodic boundaries. Every node has a left and right neighbor. A general graph usually gives us an unordered collection of neighbors. (pp. 258–277)
+
+Let the rule be “read the value to my left.” For $(1,2,3,4)$ the output is $(4,1,2,3)$. The first position reads the last one because the ring wraps around. Apply the same rule at every position and the result shifts whenever the input shifts.
+
+The lecture asks why this property forces a particular matrix structure. Let $S$ shift a signal by one place and $C$ be a linear operation. If $CS=SC$, then applying $C$ to a shifted input gives the shifted output. Test this on a signal with a single 1 and zeros elsewhere. Moving that 1 through all the positions reveals the columns of $C$. Each must be a shifted copy of the previous column. Such a matrix is **circulant** and describes circular convolution.
+
+The symmetry leaves $N$ independent numbers for a ring of size $N$, compared with $N^2$ for an arbitrary matrix. A local three-position filter needs just three weights per input-output channel pair. [Exercise 7 · build a filter](session-2-practice.md#7-check-a-circular-filter)
+
+### B6 · Fourier transform
+
+A Fourier transform describes a signal by how much of each wave pattern it contains. Think of an equalizer that can change the bass and treble separately. On a circular grid, convolution changes each Fourier mode by its own multiplier. (pp. 278–280)
+
+Take the signal $(3,1,3,1)$. It is the sum of two patterns.
+
+- A constant level $(2,2,2,2)$.
+- An alternating pattern $(1,-1,1,-1)$.
+
+Average each value with the one to its left. The constant level survives, while each alternating pair cancels. The result is $(2,2,2,2)$. This filter multiplies the constant mode by 1 and the alternating mode by 0.
+
+For a general circular convolution, transform the signal and filter, multiply matching coefficients, then transform back. A fast Fourier transform (FFT) takes order $N\log N$ operations on a regular grid. A short filter can be cheaper to apply directly. [Transcript · Fourier modes](session-2-transcript.md#why-fourier-transforms-help)
+
+### B7 · The graph Laplacian
+
+On a graph, we can build patterns that play the role of waves. Let $A$ be the adjacency matrix and $D$ the diagonal matrix of degrees. The unnormalized Laplacian $L=D-A$ measures the sum of the differences between each node and its neighbors.
+
+For the path, the degrees are $(1,2,1)$. A vector that the Laplacian scales without changing its pattern is an **eigenvector**. The multiplier is its **eigenvalue**.
+
+| Pattern on A — B — C | Result of applying $L$ | Eigenvalue |
+| --- | --- | ---: |
+| $(1,1,1)$ | $(0,0,0)$ | 0 |
+| $(1,0,-1)$ | $(1,0,-1)$ | 1 |
+| $(1,-2,1)$ | $(3,-6,3)$ | 3 |
+
+The last pattern changes most sharply between neighbors. Its larger eigenvalue means it decays faster under heat diffusion. In the unnormalized heat equation $\dot x=-Lx$, a mode with eigenvalue $\lambda$ is scaled by $e^{-t\lambda}$ after time $t$.
+
+For the neighbor-average rule, the corresponding operator is $D^{-1}L$ for nodes with positive degree. On our connected path the sum rule approaches the ordinary mean 3. The average rule approaches the degree-weighted mean $(2+2(5)+2)/4=3.5$. Both smooth the signal, but they preserve different totals. [Graphs chapter](https://geometricdeeplearning.com/book/graphs.html) · [Exercise 8](session-2-practice.md#8-find-the-graph-frequency)
+
+### Closing discussion · From states to processes
+
+A photograph of a pendulum at the bottom of its swing cannot tell you which way it is moving. A second photograph can help. The lecture made the same point about proteins. In the imatinib example, similar-looking bound structures can hide differences in how readily two proteins reach the shape that binds the molecule. (pp. 281–296) [Study of binding preferences](https://pmc.ncbi.nlm.nih.gov/articles/PMC2859544/)
+
+**What does this mean for a model?** We might need to learn which transitions are likely, which details are hidden by the measurement, and how to work with incomplete observations. This connects the morning session to [Diffusion Geometry](afternoon.md) and the later [world model readings](../pre-reads.md#day-5--reinforcement-learning-and-world-models).
+
+[Read the closing discussion](session-2-transcript.md#closing-discussion) · [Try all eight Session 2 exercises](session-2-practice.md)

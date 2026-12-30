@@ -1,8 +1,8 @@
-# Practice · Geometric deep learning
+# Day 3 · Session 1 practice
 
 [Day 3 study notes](01-geometric-deep-learning.md) · [Edited transcript](transcript.md) · [Pre-reads](../pre-reads.md#day-3--geometric-deep-learning)
 
-You need a pencil and about 20 minutes. Try each question before opening its answer. The exercises use small examples based on the lecture. The last one connects the first session to the slides after the break.
+You need a pencil and about 20 minutes. Try each question before opening its answer. The last two questions preview the graph comparisons and diffusion examples in Session 2.
 
 ## 1. Which output should move?
 
@@ -104,4 +104,4 @@ This is one discrete step of graph heat diffusion. With repeated steps of this s
 
 </details>
 
-[Return to the session](01-geometric-deep-learning.md) · [Find the next session](../schedule.md)
+[Return to the session](01-geometric-deep-learning.md) · [Try the Session 2 exercises](session-2-practice.md) · [Timetable](../schedule.md)

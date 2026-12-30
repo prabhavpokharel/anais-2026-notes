@@ -29,4 +29,9 @@ Both labs use 32 × 32 grayscale images of handwritten Devanagari characters. St
 
 ## Refined transcripts
 
-[Day 3 · Session 1 · Geometric Deep Learning](day-03/transcript.md) covers the supplied text up to the 10:00 break. Read it alongside [the slides](day-03/slides/01-geometric-deep-learning.pdf) and try the [worked exercises](day-03/practice.md). The 10:30 session has [slide-based notes](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion). Days 1 and 2 have notes from the course materials.
+Both morning sessions on Day 3 use the same [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The transcripts are edited for readability and omit background conversations.
+
+| Time | Topic | Transcript | Practice |
+| --- | --- | --- | --- |
+| 08:30–10:00 | [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) | [Session 1](day-03/transcript.md) | [Six exercises](day-03/practice.md) |
+| 10:30–12:30 | [Graph comparisons, attention, diffusion and Fourier transforms](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) | [Session 2](day-03/session-2-transcript.md) | [Eight exercises](day-03/session-2-practice.md) |

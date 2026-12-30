@@ -30,7 +30,7 @@ The reading list follows the lecturers’ *Lecture Details and Pre-reads* guide.
 
 ## Day 3 · Geometric deep learning
 
-[Session notes](day-03/01-geometric-deep-learning.md) · [Edited transcript](day-03/transcript.md) · [Worked exercises](day-03/practice.md)
+[Session notes](day-03/01-geometric-deep-learning.md) · [Session 1 transcript](day-03/transcript.md) · [Session 1 practice](day-03/practice.md) · [Session 2 transcript](day-03/session-2-transcript.md) · [Session 2 practice](day-03/session-2-practice.md)
 
 **First pass.** Try the cat and three-node graph examples in the notes. Then open the [Geometric Deep Learning textbook](https://geometricdeeplearning.com/book/) by Bronstein, Bruna, Cohen and Veličković. The authors provide free draft chapters. The [mathematical background by Sáez de Ocáriz Borde and Bronstein](https://arxiv.org/abs/2508.02723) is a reference when you need a definition.
 

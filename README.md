@@ -2,7 +2,7 @@
 
 [7th Annual Nepal AI School](https://www.anais.naamii.org.np/) · December 28, 2026 – January 7, 2027 · Bhaktapur, Nepal
 
-[Course files](resources.md) · [Full timetable](schedule.md) · [Lecturers’ pre-reads by day](pre-reads.md) · [Day 3 transcript](day-03/transcript.md) · [Day 3 exercises](day-03/practice.md)
+[Course files](resources.md) · [Full timetable](schedule.md) · [Lecturers’ pre-reads by day](pre-reads.md) · [Day 3 transcripts and exercises](#day-3--december-30)
 
 ## Start here
 
@@ -17,11 +17,11 @@ Choose a question to follow through the school. Each path starts with a familiar
 | How does a model learn from a molecule? | [Rows, columns and other axes](day-02/01-tensors.md) → [Sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) → [Reorder a graph by hand](day-03/practice.md#4-reorder-the-graph) |
 | How can a model generate a new image? | [Generative models](day-01/03-generative-ai.md) → [Autoencoder lab](day-02/lab-autoencoders.md) → [World model readings](pre-reads.md#day-5--reinforcement-learning-and-world-models) |
 
-**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. For Day 3, the [practice page](day-03/practice.md) has six questions with expandable solutions. The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
+**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 3 has 14 exercises with expandable solutions across the two morning sessions. The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
 
 ## Session notes
 
-Days 1 and 2 use the shared materials because I missed those recordings. Day 3 includes an edited transcript for 08:30–10:00 and slide-based notes for 10:30–12:30. The afternoon page has study prompts. Slide references count from the first PDF page.
+Days 1 and 2 use the shared materials because I missed those recordings. Day 3 includes edited transcripts for both morning sessions. The afternoon page has study prompts. Slide references count from the first PDF page.
 
 ## Day 1 · December 28
 
@@ -40,7 +40,9 @@ Days 1 and 2 use the shared materials because I missed those recordings. Day 3 i
 ## Day 3 · December 30
 
 - [Geometric deep learning](day-03/01-geometric-deep-learning.md) · [Slides](day-03/slides/01-geometric-deep-learning.pdf) — Michael Bronstein, 08:30–12:30. Symmetry, sets, graphs, grids and diffusion.
-  - [Session 1 edited transcript](day-03/transcript.md) · [Six exercises with solutions](day-03/practice.md) · [Reading by lecture block](pre-reads.md#day-3--geometric-deep-learning)
+  - **08:30–10:00** · [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) · [Session 1 transcript](day-03/transcript.md) · [Six exercises](day-03/practice.md)
+  - **10:30–12:30** · [Graph comparisons, attention and diffusion](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Session 2 transcript](day-03/session-2-transcript.md) · [Eight exercises](day-03/session-2-practice.md)
+  - [Reading by lecture block](pre-reads.md#day-3--geometric-deep-learning)
 - [Diffusion Geometry and GDL lab](day-03/afternoon.md) — Iolo Jones, 14:00–15:30. Lab, 16:00–18:00. Schedule and study questions pending session notes.
 
 ## Adding session notes
