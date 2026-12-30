@@ -49,6 +49,12 @@ The reading list follows the lecturers’ *Lecture Details and Pre-reads* guide.
 
 For the lecture’s orchestra analogy, ask which parts of a calculation can run at once. [Sara Hooker’s The Hardware Lottery](https://arxiv.org/abs/2009.06489)
 
+### Afternoon · Diffusion geometry
+
+[Session 3 notes](day-03/afternoon.md) · [Transcript](day-03/session-3-transcript.md) · [Practice](day-03/session-3-practice.md)
+
+Start with the two-room example on slides 108–112. Why do both goal images look equally different from the starting image, even though one route takes almost five times as many steps? Then return to slides 76–86 to see how a random walk can reveal local directions. [Lecture slides](day-03/slides/03-diffusion-geometry.pdf)
+
 ## Day 4 · Structured data and generation
 
 The guide lists foundation models on structured data and generative modeling without a separate reading list. Review [sets and graphs](day-03/01-geometric-deep-learning.md) and [generative models](day-01/03-generative-ai.md). What would a model need to learn to generate a graph with plausible connections?

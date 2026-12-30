@@ -277,4 +277,4 @@ Geometry can also guide the design of a latent space for planning. One idea is t
 
 In chemistry, equivariant architectures are common. In other fields large pretrained models are widespread. In scientific applications where data are scarce, specialized models can still have an advantage. How this will develop remains an open question.
 
-[Continue with the study notes](01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Try the exercises](session-2-practice.md) · [Afternoon schedule](afternoon.md)
+[Continue with the study notes](01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Try the exercises](session-2-practice.md) · [Session 3 transcript](session-3-transcript.md)

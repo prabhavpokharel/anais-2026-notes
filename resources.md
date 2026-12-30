@@ -15,7 +15,7 @@ The slides, lab primers and student notebooks are original files from the partic
 | Day 2 · 10:30 | Ashutosh Modi | [LLM Alignment](day-02/slides/02-alignment.pdf) · 324 pages | [Learning from preferences](day-02/02-alignment.md) |
 | Day 2 · 14:00 | Mar Gonzàlez I Català | [Interpretability of LLMs](day-02/slides/03-interpretability.zip) · ZIP | [How to open the deck](day-02/03-interpretability.md) |
 | Day 3 · 08:30 and 10:30 | Michael Bronstein | [Geometric Deep Learning](day-03/slides/01-geometric-deep-learning.pdf) · 323 pages | [Symmetry, graphs and diffusion](day-03/01-geometric-deep-learning.md) |
-| Day 3 · 14:00 | Iolo Jones | [Diffusion geometry: finding and using the structure of data](day-03/slides/03-diffusion-geometry.pdf) · 118 pages | [Afternoon study prompts](day-03/afternoon.md) |
+| Day 3 · 14:00 | Iolo Jones | [Diffusion geometry: finding and using the structure of data](day-03/slides/03-diffusion-geometry.pdf) · 118 pages | [Diffusion geometry notes](day-03/afternoon.md) |
 
 If GitHub skips a large PDF preview, use **Download raw file** on the file page. The [Day 3 morning deck](https://raw.githubusercontent.com/prabhavpokharel/anais-2026-notes/main/day-03/slides/01-geometric-deep-learning.pdf) is about 64 MB. For the [interpretability archive](https://raw.githubusercontent.com/prabhavpokharel/anais-2026-notes/main/day-02/slides/03-interpretability.zip), extract the ZIP and open the included `index.html` in Chrome or Edge.
 
@@ -30,9 +30,10 @@ Both labs use 32 × 32 grayscale images of handwritten Devanagari characters. St
 
 ## Refined transcripts
 
-Both morning sessions on Day 3 use the same [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The transcripts are edited for readability and omit background conversations.
+The transcripts are edited for readability and omit background conversations. The first two sessions use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
 
 | Time | Topic | Transcript | Practice |
 | --- | --- | --- | --- |
 | 08:30–10:00 | [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) | [Session 1](day-03/transcript.md) | [Six exercises](day-03/practice.md) |
 | 10:30–12:30 | [Graph comparisons, attention, diffusion and Fourier transforms](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) | [Session 2](day-03/session-2-transcript.md) | [Eight exercises](day-03/session-2-practice.md) |
+| 14:00–15:30 | [Diffusion geometry, interpolation and world models](day-03/afternoon.md) | [Session 3](day-03/session-3-transcript.md) | [Eight exercises](day-03/session-3-practice.md) |

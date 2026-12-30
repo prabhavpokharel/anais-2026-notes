@@ -158,4 +158,4 @@ The part that varies across edges fades away, leaving $(3,3,3)$. The original to
 
 </details>
 
-[Return to Session 2](01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Afternoon study prompts](afternoon.md)
+[Return to Session 2](01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Session 3 notes on diffusion geometry](afternoon.md)

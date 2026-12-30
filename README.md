@@ -17,11 +17,11 @@ Choose a question to follow through the school. Each path starts with a familiar
 | How does a model learn from a molecule? | [Rows, columns and other axes](day-02/01-tensors.md) → [Sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) → [Reorder a graph by hand](day-03/practice.md#4-reorder-the-graph) |
 | How can a model generate a new image? | [Generative models](day-01/03-generative-ai.md) → [Autoencoder lab](day-02/lab-autoencoders.md) → [World model readings](pre-reads.md#day-5--reinforcement-learning-and-world-models) |
 
-**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 3 has 14 exercises with expandable solutions across the two morning sessions. The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
+**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 3 has 22 exercises with expandable solutions across three sessions. The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
 
 ## Session notes
 
-Days 1 and 2 use the shared materials because I missed those recordings. Day 3 includes edited transcripts for both morning sessions, the afternoon lecture slides and lab study prompts. Slide references count from the first PDF page.
+Days 1 and 2 use the shared materials because I missed those recordings. Day 3 includes slides, notes and edited transcripts for all three lectures, plus lab study prompts. Slide references count from the first PDF page.
 
 ## Day 1 · December 28
 
@@ -43,7 +43,8 @@ Days 1 and 2 use the shared materials because I missed those recordings. Day 3 i
   - **08:30–10:00** · [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) · [Session 1 transcript](day-03/transcript.md) · [Six exercises](day-03/practice.md)
   - **10:30–12:30** · [Graph comparisons, attention and diffusion](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) · [Session 2 transcript](day-03/session-2-transcript.md) · [Eight exercises](day-03/session-2-practice.md)
   - [Reading by lecture block](pre-reads.md#day-3--geometric-deep-learning)
-- **14:00–15:30** · [Session 3: Diffusion Geometry](day-03/afternoon.md) · [Slides](day-03/slides/03-diffusion-geometry.pdf) — Iolo Jones.
+- **14:00–15:30** · [Session 3: Diffusion Geometry](day-03/afternoon.md) · [Slides](day-03/slides/03-diffusion-geometry.pdf) — Iolo Jones. Learn how random walks reveal the shape of a dataset and why a wall changes the distance to a goal.
+  - [Session 3 transcript](day-03/session-3-transcript.md) · [Eight exercises](day-03/session-3-practice.md)
 - **16:00–18:00** · [GDL lab study prompts](day-03/afternoon.md#16001800--gdl-lab)
 
 ## Adding session notes
