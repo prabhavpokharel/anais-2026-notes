@@ -36,13 +36,16 @@ Francesco Ruscio and Manuel Lecha’s tutorial includes seven core exercises and
 
 ## Refined transcripts
 
-The transcripts are edited for readability and omit background conversations. All three Day 1 transcripts include elapsed timestamps. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
+The transcripts are edited for readability and omit background conversations. Day 1 and Day 2 transcripts include elapsed timestamps. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
 
 | Day and time | Topic | Transcript | Practice |
 | --- | --- | --- | --- |
 | Day 1 · 08:30–10:00 | [From Math to Machine Learning](day-01/01-machine-learning.md) | [Session 1](day-01/transcript.md) | [Eight exercises](day-01/practice.md) |
 | Day 1 · 10:30–12:30 | [Deep Learning for Computer Vision](day-01/02-computer-vision.md) | [Session 2](day-01/session-2-transcript.md) | [Eight exercises](day-01/session-2-practice.md) |
 | Day 1 · 14:00–15:30 | [Generative AI and governance](day-01/03-generative-ai.md) | [Session 3](day-01/session-3-transcript.md) | [Eight exercises](day-01/session-3-practice.md) |
+| Day 2 · 08:30–10:00 | [Tensor Computing for Machine Learning](day-02/01-tensors.md) | [Session 1](day-02/transcript.md) | [Eight exercises](day-02/practice.md) |
+| Day 2 · 10:30–12:30 | [LLM alignment and safety](day-02/02-alignment.md) | [Session 2](day-02/session-2-transcript.md) | [Eight exercises](day-02/session-2-practice.md) |
+| Day 2 · 14:00–15:30 | [Interpretability of LLMs](day-02/03-interpretability.md) | [Session 3](day-02/session-3-transcript.md) | [Eight exercises](day-02/session-3-practice.md) |
 | Day 3 · 08:30–10:00 | [Symmetry, sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) | [Session 1](day-03/transcript.md) | [Six exercises](day-03/practice.md) |
 | Day 3 · 10:30–12:30 | [Graph comparisons, attention, diffusion and Fourier transforms](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) | [Session 2](day-03/session-2-transcript.md) | [Eight exercises](day-03/session-2-practice.md) |
 | Day 3 · 14:00–15:30 | [Diffusion geometry, interpolation and world models](day-03/afternoon.md) | [Session 3](day-03/session-3-transcript.md) | [Eight exercises](day-03/session-3-practice.md) |

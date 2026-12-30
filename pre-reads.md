@@ -18,7 +18,7 @@ The reading list follows the lecturers’ *Lecture Details and Pre-reads* guide.
 
 ### Tensor computing
 
-[Session notes](day-02/01-tensors.md) · Start with a table of temperatures measured at different sites over time. Add another axis for the sensor type. What relationships would you want to preserve if you compressed the data?
+[Session notes](day-02/01-tensors.md) · [Transcript](day-02/transcript.md) · [Exercises](day-02/practice.md) · Start with a table of temperatures measured at different sites over time. Add another axis for the sensor type. What relationships would you want to preserve if you compressed the data?
 
 - For a concrete application, identify the axes of a brain recording. [He, Liu and Zhu on tensor decomposition for brain data](https://ieeexplore.ieee.org/document/11264279)
 - For the underlying operations, use the book by Liu, Liu, Long and Zhu. [Tensor Computation for Data Analysis](https://link.springer.com/book/10.1007/978-3-030-74386-4)
@@ -26,7 +26,7 @@ The reading list follows the lecturers’ *Lecture Details and Pre-reads* guide.
 
 ### Interpretability
 
-[Session notes](day-02/03-interpretability.md) · Revisit the [GPT](https://www.3blue1brown.com/lessons/gpt/) and [attention](https://www.3blue1brown.com/lessons/attention/) lessons. Then pick a feature in [Neuronpedia](https://www.neuronpedia.org/) and compare examples that activate it. Can you think of a sentence that would test your interpretation?
+[Session notes](day-02/03-interpretability.md) · [Transcript](day-02/session-3-transcript.md) · [Exercises](day-02/session-3-practice.md) · Revisit the [GPT](https://www.3blue1brown.com/lessons/gpt/) and [attention](https://www.3blue1brown.com/lessons/attention/) lessons. Then pick a feature in [Neuronpedia](https://www.neuronpedia.org/) and compare examples that activate it. Can you think of a sentence that would test your interpretation?
 
 ## Day 3 · Geometric deep learning
 

@@ -17,11 +17,11 @@ Choose a question to follow through the school. Each path starts with a familiar
 | How does a model learn from a molecule? | [Rows, columns and other axes](day-02/01-tensors.md) → [Sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) → [Reorder a graph by hand](day-03/practice.md#4-reorder-the-graph) |
 | How can a model generate a new image? | [Generative models](day-01/03-generative-ai.md) → [Autoencoder lab](day-02/lab-autoencoders.md) → [World model readings](pre-reads.md#day-5--reinforcement-learning-and-world-models) |
 
-**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 1 has 24 exercises across [machine learning](day-01/practice.md), [computer vision](day-01/session-2-practice.md) and [generative AI](day-01/session-3-practice.md). Day 3 has 22 exercises with expandable solutions across three sessions. The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
+**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 1 has 24 exercises across [machine learning](day-01/practice.md), [computer vision](day-01/session-2-practice.md) and [generative AI](day-01/session-3-practice.md). Day 2 has 24 exercises across [tensor computing](day-02/practice.md), [LLM alignment](day-02/session-2-practice.md) and [interpretability](day-02/session-3-practice.md). Day 3 has 22 exercises with expandable solutions across three sessions. The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
 
 ## Session notes
 
-All three lectures on Day 1 and all three on Day 3 have edited transcripts. Day 2 notes use the shared course materials. Slide references count from the first PDF page.
+Each of the nine lectures on Days 1–3 has an edited transcript. Slide references count from the first PDF page or the opening slide of the interpretability deck.
 
 ## Day 1 · December 28
 
@@ -35,8 +35,11 @@ All three lectures on Day 1 and all three on Day 3 have edited transcripts. Day 
 ## Day 2 · December 29
 
 - [Tensor computing for machine learning](day-02/01-tensors.md) · [Slides](day-02/slides/01-tensors.pdf) — Prof. Yipeng Liu. Choose a decomposition for data with several axes.
+  - [Session 1 transcript with timestamps](day-02/transcript.md) · [Eight exercises with solutions](day-02/practice.md)
 - [LLM alignment and safety](day-02/02-alignment.md) · [Slides](day-02/slides/02-alignment.pdf) — Prof. Ashutosh Modi. Trace how preferences become a training signal.
+  - [Session 2 transcript with timestamps](day-02/session-2-transcript.md) · [Eight exercises with solutions](day-02/session-2-practice.md)
 - [LLM interpretability](day-02/03-interpretability.md) · [Slide archive](day-02/slides/03-interpretability.zip) — Mar Gonzàlez I Català. Test explanations by intervening in a model.
+  - [Session 3 transcript with timestamps](day-02/session-3-transcript.md) · [Eight exercises with solutions](day-02/session-3-practice.md)
 - [The Crooked Scanner](day-02/lab-crooked-scanner.md) · [Primer](day-02/labs/crooked-scanner.pdf) · [Notebook](day-02/labs/crooked-scanner.ipynb) — Recognize Devanagari characters despite rotation and damage.
 - [Autoencoders and VAEs](day-02/lab-autoencoders.md) · [Primer](day-02/labs/autoencoders.pdf) · [Notebook](day-02/labs/autoencoders.ipynb) — Compare reconstruction, sampling and classification on the same images.
 
