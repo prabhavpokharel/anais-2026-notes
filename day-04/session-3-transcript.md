@@ -138,4 +138,4 @@ The references are on PDF pages 34–35. Thank you.
 
 *Study clarification.* The final answer refers to the lecture’s construction assumptions. Applying an arbitrary new mask to an arbitrary model can change the distribution of final graphs.
 
-[Return to the notes](03-discrete-graph-generation.md) · [Practice with solutions](session-3-practice.md)
+[Return to the notes](03-discrete-graph-generation.md) · [Practice with solutions](session-3-practice.md) · [Continue to Session 4](session-4-transcript.md)

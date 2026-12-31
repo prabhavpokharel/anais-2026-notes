@@ -63,6 +63,8 @@ Start with the two-room example on slides 108–112. Why do both goal images loo
 
 [Session 3 notes](day-04/03-discrete-graph-generation.md) · [Transcript](day-04/session-3-transcript.md) · [Exercises](day-04/session-3-practice.md)
 
+[Session 4 notes](day-04/04-generative-modeling.md) · [Transcript](day-04/session-4-transcript.md) · [Exercises](day-04/session-4-practice.md) · [Graph foundation models lab](day-04/lab-graph-foundation-models.md)
+
 The guide lists foundation models on structured data and generative modeling without a separate reading list. Review [sets and graphs](day-03/01-geometric-deep-learning.md) and [generative models](day-01/03-generative-ai.md). What would a model need to learn to generate a graph with plausible connections?
 
 ## Day 5 · Reinforcement learning and world models

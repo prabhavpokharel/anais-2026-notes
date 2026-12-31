@@ -132,4 +132,4 @@ RelAgent uses a language model to search for useful SQL queries and a predictive
 
 **A check for your own project.** If you predict churn on May 10, C1’s May 12 purchase is still in the future. Using it would leak information into the prediction. At that cutoff the recorded spending is €90. Keep the test set separate from the search for a good solution.
 
-[Try the eight exercises](session-2-practice.md) · [Read the lecture](session-2-transcript.md) · [Review graph symmetries](01-graph-foundation-models.md) · [Continue to graph generation](03-discrete-graph-generation.md)
+[Try the eight exercises](session-2-practice.md) · [Read the lecture](session-2-transcript.md) · [Review graph symmetries](01-graph-foundation-models.md) · [Continue to graph generation](03-discrete-graph-generation.md) · [Try the graph priors lab](lab-graph-foundation-models.md)

@@ -118,4 +118,4 @@ PDF page 31 reports 100% validity for the Kill Matching variants on the shown be
 
 **Try the idea outside molecules.** On a fixed graph, choose as many nodes as possible without choosing adjacent nodes. Each time you select a node, mask its neighbors. That preserves the constraint. Whether you end up with the largest possible set depends on your choices. (PDF page 32)
 
-[Try the eight exercises](session-3-practice.md) · [Read the lecture](session-3-transcript.md) · [Review priors from Session 2](02-graph-foundation-models-priors.md)
+[Try the eight exercises](session-3-practice.md) · [Read the lecture](session-3-transcript.md) · [Review priors from Session 2](02-graph-foundation-models-priors.md) · [Continue to generative modeling](04-generative-modeling.md)
