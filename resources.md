@@ -17,6 +17,7 @@ The course files come from the participant folder and the slides and notebooks s
 | Day 3 · 08:30 and 10:30 | Michael Bronstein | [Geometric Deep Learning](day-03/slides/01-geometric-deep-learning.pdf) · 323 pages | [Symmetry, graphs and diffusion](day-03/01-geometric-deep-learning.md) |
 | Day 3 · 14:00 | Iolo Jones | [Diffusion geometry: finding and using the structure of data](day-03/slides/03-diffusion-geometry.pdf) · 118 pages | [Diffusion geometry notes](day-03/afternoon.md) |
 | Day 4 · 08:30 | İsmail İlkan Ceylan | [Graph Foundation Models through the Lens of Symmetries](day-04/slides/01-graph-foundation-models.pdf) · 85 pages | [Graph symmetries and transfer](day-04/01-graph-foundation-models.md) |
+| Day 4 · 10:30 | Louis Tichelman | [Graph Foundation Models through the Lens of Priors](day-04/slides/02-graph-foundation-models-priors.pptx) · 84 slides | [Priors and in-context learning](day-04/02-graph-foundation-models-priors.md) |
 
 If GitHub skips a large PDF preview, use **Download raw file** on the file page. The [Day 3 morning deck](https://raw.githubusercontent.com/prabhavpokharel/anais-2026-notes/main/day-03/slides/01-geometric-deep-learning.pdf) is about 64 MB. For the [interpretability archive](https://raw.githubusercontent.com/prabhavpokharel/anais-2026-notes/main/day-02/slides/03-interpretability.zip), extract the ZIP and open the included `index.html` in Chrome or Edge.
 
@@ -37,7 +38,7 @@ Francesco Ruscio and Manuel Lecha’s tutorial includes seven core exercises and
 
 ## Refined transcripts
 
-The transcripts are edited for readability and omit background conversations. Day 1 and Day 2 transcripts include elapsed timestamps. The Day 4 Session 1 transcript uses slide ranges. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
+The transcripts are edited for readability and omit background conversations. Day 1 and Day 2 transcripts include elapsed timestamps. Both Day 4 transcripts use slide ranges. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
 
 | Day and time | Topic | Transcript | Practice |
 | --- | --- | --- | --- |
@@ -51,3 +52,4 @@ The transcripts are edited for readability and omit background conversations. Da
 | Day 3 · 10:30–12:30 | [Graph comparisons, attention, diffusion and Fourier transforms](day-03/01-geometric-deep-learning.md#b--from-tokens-to-diffusion) | [Session 2](day-03/session-2-transcript.md) | [Eight exercises](day-03/session-2-practice.md) |
 | Day 3 · 14:00–15:30 | [Diffusion geometry, interpolation and world models](day-03/afternoon.md) | [Session 3](day-03/session-3-transcript.md) | [Eight exercises](day-03/session-3-practice.md) |
 | Day 4 · 08:30–10:00 | [Graph foundation models through the lens of symmetries](day-04/01-graph-foundation-models.md) | [Session 1](day-04/transcript.md) | [Eight exercises](day-04/practice.md) |
+| Day 4 · 10:30–12:00 | [Graph foundation models through the lens of priors](day-04/02-graph-foundation-models-priors.md) | [Session 2](day-04/session-2-transcript.md) | [Eight exercises](day-04/session-2-practice.md) |

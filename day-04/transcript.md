@@ -188,4 +188,4 @@ We have mainly discussed predictive tasks such as node classification and link p
 
 Thank you. I’m happy to take questions before the tea break.
 
-[Return to the study notes](01-graph-foundation-models.md) · [Practice with solutions](practice.md) · [Day 3 graph neural network lab](../day-03/afternoon.md#16001800--gdl-lab)
+[Return to the study notes](01-graph-foundation-models.md) · [Practice with solutions](practice.md) · [Continue to Session 2](session-2-transcript.md) · [Day 3 graph neural network lab](../day-03/afternoon.md#16001800--gdl-lab)

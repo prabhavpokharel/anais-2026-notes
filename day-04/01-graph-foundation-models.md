@@ -170,4 +170,4 @@ Train a model on several graphs and hold out a whole graph for testing. First re
 
 Then test predictive accuracy on genuinely new examples. Compare with a simple baseline and report which parts of the problem changed. The first experiment tests symmetry. The second tests whether the model learned something useful for the new graph.
 
-[Try the eight exercises](practice.md) · [Read the lecture](transcript.md) · [Explore the Day 3 GNN notebook](../day-03/afternoon.md#16001800--gdl-lab)
+[Try the eight exercises](practice.md) · [Read the lecture](transcript.md) · [Continue to priors](02-graph-foundation-models-priors.md) · [Explore the Day 3 GNN notebook](../day-03/afternoon.md#16001800--gdl-lab)

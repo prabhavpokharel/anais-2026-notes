@@ -17,11 +17,11 @@ Choose a question to follow through the school. Each path starts with a familiar
 | How does a model learn from a molecule? | [Rows, columns and other axes](day-02/01-tensors.md) → [Sets and graphs](day-03/01-geometric-deep-learning.md#a--symmetry-sets-and-graphs) → [Reorder a graph by hand](day-03/practice.md#4-reorder-the-graph) |
 | How can a model generate a new image? | [Generative models](day-01/03-generative-ai.md) → [Autoencoder lab](day-02/lab-autoencoders.md) → [World model readings](pre-reads.md#day-5--reinforcement-learning-and-world-models) |
 
-**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 1 has 24 exercises across [machine learning](day-01/practice.md), [computer vision](day-01/session-2-practice.md) and [generative AI](day-01/session-3-practice.md). Day 2 has 24 exercises across [tensor computing](day-02/practice.md), [LLM alignment](day-02/session-2-practice.md) and [interpretability](day-02/session-3-practice.md). Day 3 has 22 exercises with expandable solutions across three sessions. Day 4 starts with [eight graph foundation model exercises](day-04/practice.md). The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
+**How to study a session.** Read the example, cover the result and try to predict it. If you get stuck, follow the slide reference or the matching section of the transcript. Day 1 has 24 exercises across [machine learning](day-01/practice.md), [computer vision](day-01/session-2-practice.md) and [generative AI](day-01/session-3-practice.md). Day 2 has 24 exercises across [tensor computing](day-02/practice.md), [LLM alignment](day-02/session-2-practice.md) and [interpretability](day-02/session-3-practice.md). Day 3 has 22 exercises with expandable solutions across three sessions. Day 4 has 16 exercises on [graph symmetries](day-04/practice.md) and [priors](day-04/session-2-practice.md). The [reading guide](pre-reads.md) gives you a question to keep in mind as you read each topic.
 
 ## Session notes
 
-The nine lectures on Days 1–3 and the first lecture on Day 4 have edited transcripts. Slide references count from the first PDF page or the opening slide of the interpretability deck.
+The nine lectures on Days 1–3 and the first two talks on Day 4 have edited transcripts. Slide references count from the first PDF page or the opening slide of each presentation.
 
 ## Day 1 · December 28
 
@@ -57,6 +57,8 @@ The nine lectures on Days 1–3 and the first lecture on Day 4 have edited trans
 
 - **08:30–10:00** · [Graph foundation models through the lens of symmetries](day-04/01-graph-foundation-models.md) · [Slides](day-04/slides/01-graph-foundation-models.pdf) — İsmail İlkan Ceylan. See how a model can handle new features, labels and relations.
   - [Session 1 transcript by slide range](day-04/transcript.md) · [Eight exercises with solutions](day-04/practice.md)
+- **10:30–12:00** · [Graph foundation models through the lens of priors](day-04/02-graph-foundation-models-priors.md) · [PowerPoint](day-04/slides/02-graph-foundation-models-priors.pptx) — Louis Tichelman. Learn how a model uses visible labels to predict missing ones.
+  - [Session 2 transcript by slide range](day-04/session-2-transcript.md) · [Eight exercises with solutions](day-04/session-2-practice.md)
 
 ## Adding session notes
 
