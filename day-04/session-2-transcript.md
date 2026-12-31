@@ -182,4 +182,4 @@ We can view in-context learning as Bayesian inference. The model uses the visibl
 
 Wander shows how one model can work across several tasks. Adjusting the computation at inference time, through random walks or an agent’s search, is a promising direction. Thank you.
 
-[Return to the notes](02-graph-foundation-models-priors.md) · [Practice with solutions](session-2-practice.md)
+[Return to the notes](02-graph-foundation-models-priors.md) · [Practice with solutions](session-2-practice.md) · [Continue to graph generation](session-3-transcript.md)
