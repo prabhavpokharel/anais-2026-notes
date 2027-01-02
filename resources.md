@@ -1,6 +1,6 @@
 # ANAIS 2026 course files
 
-[Study notes](README.md) · [Timetable](schedule.md) · [Pre-reads](pre-reads.md)
+[Study notes](README.md) · [Speakers](speakers.md) · [Timetable](schedule.md) · [Pre-reads](pre-reads.md)
 
 The course files come from the participant folder and the slides and notebooks shared during the school. The filenames here follow the session order. Open a session’s notes for worked examples and page references.
 

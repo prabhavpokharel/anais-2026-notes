@@ -1,6 +1,6 @@
 # ANAIS 2026 timetable
 
-[Study notes](README.md) · [Lecturers’ pre-reads](pre-reads.md) · Kathmandu World School, Bhaktapur · Nepal local time
+[Study notes](README.md) · [Speakers](speakers.md) · [Lecturers’ pre-reads](pre-reads.md) · Kathmandu World School, Bhaktapur · Nepal local time
 
 The dates and time slots follow the participant timetable. Day numbers follow the lecture guide, which skips the January 1 hike. Linked sessions have notes or study prompts. For a transcript, the date and start time identify the session.
 

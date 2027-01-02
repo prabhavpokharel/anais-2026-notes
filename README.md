@@ -2,7 +2,7 @@
 
 [7th Annual Nepal AI School](https://www.anais.naamii.org.np/) · December 28, 2026 – January 7, 2027 · Bhaktapur, Nepal
 
-[Course files](resources.md) · [Full timetable](schedule.md) · [Lecturers’ pre-reads by day](pre-reads.md) · [Transcripts and exercises](resources.md#refined-transcripts)
+[Course files](resources.md) · [Speakers](speakers.md) · [Full timetable](schedule.md) · [Lecturers’ pre-reads by day](pre-reads.md) · [Transcripts and exercises](resources.md#refined-transcripts)
 
 ## Start here
 
