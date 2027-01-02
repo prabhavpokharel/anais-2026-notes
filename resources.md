@@ -47,7 +47,7 @@ The lab guide explains the posterior calculation, the class permutation check an
 
 ## Refined transcripts
 
-The transcripts are edited for readability and omit background conversations. Day 1 and Day 2 transcripts include elapsed timestamps. The four Day 4 transcripts and the January 2 RL transcript use slide or PDF page ranges. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
+The transcripts are edited for readability and omit background conversations. The January 2 World Models transcript uses topic headings. Day 1 and Day 2 transcripts include elapsed timestamps. The four Day 4 transcripts and the January 2 RL transcript use slide or PDF page ranges. The two morning sessions on Day 3 use the [Geometric Deep Learning deck](day-03/slides/01-geometric-deep-learning.pdf). The afternoon lecture uses the [Diffusion Geometry deck](day-03/slides/03-diffusion-geometry.pdf).
 
 | Day and time | Topic | Transcript | Practice |
 | --- | --- | --- | --- |
@@ -65,3 +65,4 @@ The transcripts are edited for readability and omit background conversations. Da
 | Day 4 · 12:00–12:30 | [Discrete methods for graph generation](day-04/03-discrete-graph-generation.md) | [Session 3](day-04/session-3-transcript.md) | [Eight exercises](day-04/session-3-practice.md) |
 | Day 4 · 14:00–15:30 | [Generative modeling](day-04/04-generative-modeling.md) | [Session 4](day-04/session-4-transcript.md) | [Eight exercises](day-04/session-4-practice.md) |
 | Day 5 · January 2 · 08:30–10:00 | [Foundations of reinforcement learning](day-05/01-reinforcement-learning.md) | [Session 1](day-05/transcript.md) | [Eight exercises](day-05/practice.md) |
+| Day 5 · January 2 · 10:30–12:30 | World Models · Loris Bazzani | [Session 2](day-05/session-2-transcript.md) | — |

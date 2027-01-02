@@ -26,7 +26,7 @@ Select a speaker’s linked name for their profile or a linked session title for
 |  | **Kacper Wyrwal**<br>University of Oxford | Day 4 · [Discrete graph generation](day-04/03-discrete-graph-generation.md)<br>How can a model build a tree by choosing one edge at a time? |
 | <img src="images/speakers/alexander-tong.jpg" width="88" alt="Alexander Tong"> | **[Alexander Tong](https://alextong.net)**<br>AITHYRA | Day 4 · [Generative modeling](day-04/04-generative-modeling.md)<br>How can a model learn to move random noise toward a realistic sample? |
 | <img src="images/speakers/manoj-shakya.png" width="88" alt="Manoj Shakya"> | **[Manoj Shakya](https://www.linkedin.com/in/manojshakya/)**<br>Kathmandu University | Day 5 · [Introduction to reinforcement learning](day-05/01-reinforcement-learning.md)<br>How does a robot learn which way to move on a grid? |
-| <img src="images/speakers/loris-bazzani.jpg" width="88" alt="Loris Bazzani"> | **[Loris Bazzani](https://lorisbaz.github.io/)**<br>University of Verona | Day 5 · World models<br>How can a model predict what happens next in a scene? |
+| <img src="images/speakers/loris-bazzani.jpg" width="88" alt="Loris Bazzani"> | **[Loris Bazzani](https://lorisbaz.github.io/)**<br>University of Verona | Day 5 · [World models transcript](day-05/session-2-transcript.md)<br>How can a model predict what happens next in a scene? |
 | <img src="images/speakers/saurav-jha.jpg" width="88" alt="Saurav Jha"> | **[Saurav Jha](https://mila.quebec/en/directory/saurav-jha)**<br>Mila – Quebec Artificial Intelligence Institute | Day 5 · World models for reasoning and control<br>How can an agent use predicted outcomes to choose an action? |
 
 ## Days 6–10 · January 3–7

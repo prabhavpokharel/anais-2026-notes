@@ -21,7 +21,7 @@ Choose a question to follow through the school. Each path starts with a familiar
 
 ## Session notes
 
-All 13 lectures on Days 1–4 and the January 2 introduction to reinforcement learning have edited transcripts. Slide references count from the first PDF page or the opening slide of each presentation.
+All 13 lectures on Days 1–4 and the first two lectures on January 2 have edited transcripts. Slide references count from the first PDF page or the opening slide of each presentation.
 
 ## Day 1 · December 28
 
@@ -71,6 +71,8 @@ This is Day 6 counting the January 1 hike. The repo follows the lecture guide, w
 
 - **08:30–10:00** · [Foundations of reinforcement learning](day-05/01-reinforcement-learning.md) · [Slides](day-05/slides/01-reinforcement-learning.pdf) — Dr. Manoj Shakya. Train a robot to reach a diamond with tabular Q-learning.
   - [Session 1 transcript by slide range](day-05/transcript.md) · [Eight exercises with solutions](day-05/practice.md) · [Run the Python example](day-05/01-reinforcement-learning.md#train-the-robot-in-python)
+- **10:30–12:30** · World Models — Dr. Loris Bazzani. Follow the path from matching images with captions to predicting how a robot’s actions change its surroundings.
+  - [Session 2 transcript by topic](day-05/session-2-transcript.md) · [Predicting the effects of actions](day-05/session-2-transcript.md#predicting-the-effects-of-actions)
 
 ## Adding session notes
 
