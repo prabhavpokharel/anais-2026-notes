@@ -105,4 +105,4 @@ Suppose the reference model gives the chosen answer probability 0.10 and the rej
 
 **Safety question.** If reviewers consistently reward confident wording, how could a policy score improve while factual accuracy falls? Compare the reward with an independent check of the claims. This connects to [Day 1’s discussion of hallucination](../day-01/03-generative-ai.md).
 
-[Try the exercises](session-2-practice.md) · [Nathan Lambert’s RLHF book](https://rlhfbook.com/) · [Continue to interpretability](03-interpretability.md)
+[Try the exercises](session-2-practice.md) · [Day 5 reinforcement learning and Q-learning](../day-05/01-reinforcement-learning.md) · [Nathan Lambert’s RLHF book](https://rlhfbook.com/) · [Continue to interpretability](03-interpretability.md)

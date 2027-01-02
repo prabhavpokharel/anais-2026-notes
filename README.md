@@ -21,7 +21,7 @@ Choose a question to follow through the school. Each path starts with a familiar
 
 ## Session notes
 
-All 13 lectures on Days 1–4 have edited transcripts. Slide references count from the first PDF page or the opening slide of each presentation.
+All 13 lectures on Days 1–4 and the January 2 introduction to reinforcement learning have edited transcripts. Slide references count from the first PDF page or the opening slide of each presentation.
 
 ## Day 1 · December 28
 
@@ -64,6 +64,13 @@ All 13 lectures on Days 1–4 have edited transcripts. Slide references count fr
 - **14:00–15:30** · [Generative modeling](day-04/04-generative-modeling.md) · [Slides](day-04/slides/04-generative-modeling.pdf) — Alexander Tong. Follow a sample from noise to data and see how flow matching works.
   - [Session 4 transcript by PDF page](day-04/session-4-transcript.md) · [Eight exercises with solutions](day-04/session-4-practice.md)
 - **16:00–18:00** · [Graph foundation models lab guide](day-04/lab-graph-foundation-models.md) · [Student notebook](day-04/labs/gfm_practical.ipynb) · [Worked solution](day-04/labs/gfm_practical_solution.ipynb) — Train three models and compare how they handle new graphs.
+
+## Day 5 · January 2, 2027
+
+This is Day 6 counting the January 1 hike. The repo follows the lecture guide, which counts teaching days.
+
+- **08:30–10:00** · [Foundations of reinforcement learning](day-05/01-reinforcement-learning.md) · [Slides](day-05/slides/01-reinforcement-learning.pdf) — Dr. Manoj Shakya. Train a robot to reach a diamond with tabular Q-learning.
+  - [Session 1 transcript by slide range](day-05/transcript.md) · [Eight exercises with solutions](day-05/practice.md) · [Run the Python example](day-05/01-reinforcement-learning.md#train-the-robot-in-python)
 
 ## Adding session notes
 

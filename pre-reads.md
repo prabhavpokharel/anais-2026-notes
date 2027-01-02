@@ -71,6 +71,8 @@ The guide lists foundation models on structured data and generative modeling wit
 
 ### Reinforcement learning
 
+[Session 1 notes](day-05/01-reinforcement-learning.md) · [Transcript](day-05/transcript.md) · [Exercises](day-05/practice.md)
+
 The optional reference is Sutton and Barto’s *Reinforcement Learning: An Introduction*. Start with a small grid where an agent can move left or right. What is the state, what is an action and when does the agent receive a reward? [Book draft](https://www.incompleteideas.net/book/bookdraft2018mar21.pdf)
 
 ### See, think, act
